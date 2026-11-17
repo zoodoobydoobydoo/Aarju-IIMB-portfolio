@@ -1,0 +1,625 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Personal portfolio of Aarju — Digital design, 3D modelling, and prototyping." />
+    <title>Aarju — Portfolio</title>
+    <!-- Google Fonts: Editorial Serif, Grotesque Sans, Precision Monospace -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,400;0,500;1,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Site Header & Navigation -->
+    <header class="site-header">
+      <div class="container nav-wrapper">
+        <a class="site-logo" href="#introduction" aria-label="Aarju portfolio homepage">Aarju<span class="logo-accent">.</span></a>
+        
+        <div class="nav-actions">
+          <button
+            type="button"
+            class="theme-toggle"
+            id="theme-toggle"
+            aria-label="Toggle dark and light theme"
+            title="Toggle theme"
+          >
+            <!-- Sun icon for switching to light theme -->
+            <svg class="theme-icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+            <!-- Moon icon for switching to dark theme -->
+            <svg class="theme-icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+
+          <button
+            type="button"
+            class="mobile-nav-toggle"
+            aria-expanded="false"
+            aria-controls="primary-navigation"
+            aria-label="Toggle navigation menu"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+
+        <nav id="primary-navigation" class="site-nav">
+          <a class="nav-link" href="#about">About Me</a>
+          <a class="nav-link" href="#education">Education</a>
+          <a class="nav-link" href="#experience">Experience</a>
+          <a class="nav-link" href="#skills">Skills</a>
+          <a class="nav-link" href="#projects">Projects</a>
+          <a class="nav-link" href="#contact">Contact Me</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Persistent Sticky Side CTA (Desktop vertical, Mobile adapted) -->
+    <a class="sticky-side-cta" href="#contact" aria-label="Let's connect">
+      <span class="cta-text">LET'S CONNECT</span>
+      <span class="cta-arrow" aria-hidden="true">↗</span>
+    </a>
+
+    <main>
+      <!-- SECTION 1: INTRODUCTION (HERO) -->
+      <section class="section hero-section" id="introduction">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <div class="hero-eyebrow" aria-hidden="true">
+              <span class="hero-num">01</span>
+              <span class="hero-divider"></span>
+              <span class="hero-tag">PORTFOLIO</span>
+            </div>
+            <h1 class="hero-title">Hi there! I'm <span class="hero-name-accent">Aarju.</span></h1>
+          </div>
+
+          <div class="hero-visual-wrapper">
+            <!-- Custom Abstract Typography-Led Editorial Graphic Composition (Inline SVG) -->
+            <div class="hero-graphic-frame" aria-hidden="true">
+              <svg
+                viewBox="0 0 540 540"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                class="hero-svg"
+              >
+                <!-- Editorial Outer Frame & Corner Precision Crosshairs -->
+                <rect class="svg-frame-line" x="24" y="24" width="492" height="492" stroke-width="1.2" />
+                <path class="svg-crosshair" d="M16 24H32 M24 16V32" stroke-width="1.2" />
+                <path class="svg-crosshair" d="M508 24H524 M516 16V32" stroke-width="1.2" />
+                <path class="svg-crosshair" d="M16 516H32 M24 508V524" stroke-width="1.2" />
+                <path class="svg-crosshair" d="M508 516H524 M516 508V524" stroke-width="1.2" />
+
+                <!-- Structural Grid Alignment Lines -->
+                <line class="svg-grid-line" x1="24" y1="270" x2="516" y2="270" stroke-dasharray="3 3" />
+                <line class="svg-grid-line" x1="270" y1="24" x2="270" y2="516" stroke-dasharray="3 3" />
+
+                <!-- Secondary Muted Dusty-Rose Geometric Plane with Orthographic Guides -->
+                <rect class="svg-plane-surface" x="68" y="76" width="164" height="216" stroke-width="1" />
+                <line class="svg-plane-line" x1="68" y1="76" x2="232" y2="292" stroke-width="1" stroke-opacity="0.4" />
+                <line class="svg-plane-line" x1="232" y1="76" x2="68" y2="292" stroke-width="1" stroke-opacity="0.4" />
+                <circle class="svg-plane-circle" cx="150" cy="184" r="42" stroke-width="1" stroke-dasharray="2 2" fill="none" />
+
+                <!-- Concentric Radial Projection Rings -->
+                <circle class="svg-accent-ring" cx="345" cy="270" r="165" stroke-width="1.8" fill="none" />
+                <circle class="svg-grid-line" cx="345" cy="270" r="120" stroke-width="1" stroke-dasharray="4 4" fill="none" />
+
+                <!-- Primary Burgundy Accent Focal Disc -->
+                <circle class="svg-burgundy-disc" cx="345" cy="270" r="98" />
+
+                <!-- Expressive Letterform 'A' -->
+                <text
+                  class="svg-letter-a"
+                  x="345"
+                  y="336"
+                  text-anchor="middle"
+                  font-family="'Playfair Display', Georgia, serif"
+                  font-size="180"
+                  font-weight="700"
+                >A</text>
+
+                <!-- Caliper Measurement & Spatial Reference Marks -->
+                <line class="svg-caliper-line" x1="68" y1="315" x2="232" y2="315" stroke-width="1" />
+                <line class="svg-caliper-line" x1="68" y1="310" x2="68" y2="320" stroke-width="1" />
+                <line class="svg-caliper-line" x1="232" y1="310" x2="232" y2="320" stroke-width="1" />
+                <text class="svg-mono-text" x="150" y="332" text-anchor="middle" font-family="'DM Mono', monospace" font-size="10">164.00 MM</text>
+
+                <!-- Tangent Secondary Monolith Ring -->
+                <circle class="svg-tangent-ring" cx="150" cy="400" r="48" stroke-width="1.5" />
+                <circle class="svg-burgundy-dot" cx="150" cy="400" r="14" />
+                <line class="svg-grid-line" x1="150" y1="340" x2="150" y2="460" stroke-dasharray="2 2" />
+                <line class="svg-grid-line" x1="90" y1="400" x2="210" y2="400" stroke-dasharray="2 2" />
+
+                <!-- Fine Editorial Index Notations -->
+                <text class="svg-index-heading" x="68" y="60" font-family="'DM Mono', monospace" font-size="10" letter-spacing="2">FIG. 01 / FORM</text>
+                <text class="svg-index-badge" x="460" y="60" font-family="'DM Mono', monospace" font-size="12" font-weight="500">01</text>
+                <text class="svg-mono-text" x="345" y="480" text-anchor="middle" font-family="'DM Mono', monospace" font-size="10" letter-spacing="3">RADIAL PROJECTION · R165</text>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 2: ABOUT ME -->
+      <section class="section about-section" id="about">
+        <div class="container">
+          <header class="section-header">
+            <span class="section-index">02</span>
+            <h2 class="section-heading">About Me</h2>
+          </header>
+
+          <div class="about-grid">
+            <div class="about-quote-mark" aria-hidden="true">“</div>
+            <div class="about-text-wrapper">
+              <p class="about-text">
+                Somewhere between design, human behaviour, and business is where most of my curiosity lives. I've explored this through hands-on work in digital design, 3D modelling and prototyping. I love understanding how ideas come together, what makes people connect with them, and how they can be turned into something real.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 3: EDUCATION -->
+      <section class="section education-section" id="education">
+        <div class="container">
+          <header class="section-header">
+            <span class="section-index">03</span>
+            <h2 class="section-heading">Education</h2>
+          </header>
+
+          <div class="education-list">
+            <article class="education-entry">
+              <span class="entry-index">01</span>
+              <div class="education-main">
+                <h3 class="education-institution">Indian Institute of Management Bangalore (IIMB)</h3>
+                <p class="education-degree">BBA — Digital Business and Entrepreneurship</p>
+              </div>
+              <time class="education-period">2026–2029 · Current</time>
+            </article>
+
+            <article class="education-entry">
+              <span class="entry-index">02</span>
+              <div class="education-main">
+                <h3 class="education-institution">Indira Gandhi National Open University (IGNOU)</h3>
+                <p class="education-degree">BA (Honours) — Psychology</p>
+              </div>
+              <time class="education-period">2025–2028 · Current</time>
+            </article>
+
+            <article class="education-entry">
+              <span class="entry-index">03</span>
+              <div class="education-main">
+                <h3 class="education-institution">National Institute of Open Schooling (NIOS)</h3>
+                <p class="education-degree">Senior Secondary (Class XII)</p>
+              </div>
+              <time class="education-period">2023–2025</time>
+            </article>
+
+            <article class="education-entry">
+              <span class="entry-index">04</span>
+              <div class="education-main">
+                <h3 class="education-institution">Bosco Public School</h3>
+                <p class="education-degree">Primary and Secondary Education</p>
+                <ul class="education-details">
+                  <li>House Captain, Core Council</li>
+                  <li>Received multiple academic and extracurricular awards.</li>
+                </ul>
+              </div>
+              <time class="education-period">2013–2023</time>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 4: EXPERIENCE -->
+      <section class="section experience-section" id="experience">
+        <div class="container">
+          <header class="section-header">
+            <span class="section-index">04</span>
+            <h2 class="section-heading">Experience</h2>
+          </header>
+
+          <!-- Company heading: Displayed only ONCE, above all three roles -->
+          <div class="company-heading-block">
+            <h3 class="company-heading">HIPOWER ENGINEERING</h3>
+          </div>
+
+          <div class="roles-wrapper">
+            <!-- Role 1: Footwear Designer -->
+            <article class="role-entry">
+              <header class="role-header">
+                <h4 class="role-title">Footwear Designer</h4>
+                <time class="role-period">September 2025 – Present</time>
+              </header>
+              <p class="role-description">
+                Translate client requirements into product concepts and production-ready design assets. Iterate designs based on client feedback and approval cycles, coordinating changes to progress concepts towards manufacturing.
+              </p>
+
+              <!-- Gallery: Final shoe render is primary (greater prominence); process images are supporting -->
+              <div class="footwear-gallery">
+                <figure class="footwear-figure-primary">
+                  <div class="image-box">
+                    <img
+                      src="assets/footwear/final%20render.webp"
+                      alt="Final shoe render"
+                      loading="lazy"
+                    />
+                  </div>
+                  <figcaption>Final shoe render</figcaption>
+                </figure>
+
+                <div class="footwear-supporting-grid">
+                  <figure class="footwear-figure-supporting">
+                    <div class="image-box">
+                      <img
+                        src="assets/footwear/footwear%20process%201.jpeg"
+                        alt="Concept art &amp; topology planning"
+                        loading="lazy"
+                      />
+                    </div>
+                    <figcaption>Concept art &amp; topology planning</figcaption>
+                  </figure>
+
+                  <figure class="footwear-figure-supporting">
+                    <div class="image-box">
+                      <img
+                        src="assets/footwear/footwear%20process%202.jpeg"
+                        alt="3D modelling &amp; surface development"
+                        loading="lazy"
+                      />
+                    </div>
+                    <figcaption>3D modelling &amp; surface development</figcaption>
+                  </figure>
+                </div>
+              </div>
+            </article>
+
+            <!-- Role 2: Digital Marketing Intern -->
+            <article class="role-entry">
+              <header class="role-header">
+                <h4 class="role-title">Digital Marketing Intern</h4>
+                <time class="role-period">June 2025 – September 2025</time>
+              </header>
+              <p class="role-description">
+                Independently revamped the company's TradeIndia presence by organising product listings across 5 categories and screening incoming inquiries to identify relevant business opportunities. Directed the website development process, aligning site structure and functionality with business needs. Supported lead management and customer acquisition activities, gaining exposure to B2B and commercial operations.
+              </p>
+              <div class="company-link-wrapper">
+                <a
+                  class="company-website-link"
+                  href="https://hipowerengineering.in/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >Visit Company Website ↗</a>
+              </div>
+            </article>
+
+            <!-- Role 3: 3D Printing and Prototyping Project Lead -->
+            <article class="role-entry">
+              <header class="role-header">
+                <h4 class="role-title">3D Printing and Prototyping Project Lead</h4>
+                <time class="role-period">September 2023 – February 2025</time>
+              </header>
+              <p class="role-description">
+                Managed end-to-end prototyping workflows, from 3D modelling and print preparation to sample production and technical troubleshooting. Produced commercial samples for clients, supporting the translation of design concepts into manufacturing-ready applications. Independently operated FDM and SLA 3D printers to develop footwear prototypes and embossed samples.
+              </p>
+
+              <!-- Gallery: Natural process sequence -->
+              <div class="process-gallery">
+                <figure class="process-figure">
+                  <div class="image-box">
+                    <img
+                      src="assets/3d%20printing/vector%20concept.jpeg"
+                      alt="2D vector concept"
+                      loading="lazy"
+                    />
+                  </div>
+                  <figcaption>2D vector concept</figcaption>
+                </figure>
+
+                <figure class="process-figure">
+                  <div class="image-box">
+                    <img
+                      src="assets/3d%20printing/slicing%20process.jpeg"
+                      alt="Slicing process"
+                      loading="lazy"
+                    />
+                  </div>
+                  <figcaption>Slicing process</figcaption>
+                </figure>
+
+                <figure class="process-figure">
+                  <div class="image-box">
+                    <img
+                      src="assets/3d%20printing/final%20print.jpeg"
+                      alt="Final physical prints"
+                      loading="lazy"
+                    />
+                  </div>
+                  <figcaption>Final physical prints</figcaption>
+                </figure>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 5: SKILLS & CERTIFICATIONS -->
+      <section class="section skills-section" id="skills">
+        <div class="container">
+          <header class="section-header">
+            <span class="section-index">05</span>
+            <h2 class="section-heading">Skills &amp; Certifications</h2>
+          </header>
+
+          <div class="skills-certifications-layout">
+            <!-- Part 1: Skills (4 categories) -->
+            <div class="skills-block">
+              <div class="skills-grid">
+                <div class="skill-category">
+                  <h3 class="category-heading">Execution</h3>
+                  <ul class="skill-list">
+                    <li class="skill-item">Project coordination</li>
+                    <li class="skill-item">Follow-ups</li>
+                    <li class="skill-item">Documentation</li>
+                    <li class="skill-item">Lead management</li>
+                    <li class="skill-item">Client communication</li>
+                  </ul>
+                </div>
+
+                <div class="skill-category">
+                  <h3 class="category-heading">Design &amp; Prototyping</h3>
+                  <ul class="skill-list">
+                    <li class="skill-item">Rhino 3D</li>
+                    <li class="skill-item">Grasshopper</li>
+                    <li class="skill-item">Blender</li>
+                    <li class="skill-item">FDM/SLA 3D Printing</li>
+                  </ul>
+                </div>
+
+                <div class="skill-category">
+                  <h3 class="category-heading">Product Development</h3>
+                  <ul class="skill-list">
+                    <li class="skill-item">Footwear Design</li>
+                    <li class="skill-item">3D Modelling</li>
+                    <li class="skill-item">Prototype Development</li>
+                  </ul>
+                </div>
+
+                <div class="skill-category">
+                  <h3 class="category-heading">Languages</h3>
+                  <ul class="skill-list">
+                    <li class="skill-item">English (Native/Bilingual)</li>
+                    <li class="skill-item">Hindi (Native/Bilingual)</li>
+                    <li class="skill-item">French (Elementary)</li>
+                    <li class="skill-item">Mandarin (Elementary)</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <!-- Part 2: Certifications (Simple clean list, exact order, no cards) -->
+            <div class="certifications-block">
+              <header class="certs-header">
+                <h3 class="certs-subheading">Certifications</h3>
+              </header>
+
+              <ol class="certifications-list">
+                <li class="certification-entry">
+                  <span class="cert-index">01</span>
+                  <span class="cert-title">Making: The Future of Footwear</span>
+                  <time class="cert-date">April 2025</time>
+                </li>
+                <li class="certification-entry">
+                  <span class="cert-index">02</span>
+                  <span class="cert-title">AI for Footwear</span>
+                  <time class="cert-date">February 2025</time>
+                </li>
+                <li class="certification-entry">
+                  <span class="cert-index">03</span>
+                  <span class="cert-title">Lattice Design in Grasshopper</span>
+                  <time class="cert-date">January 2025</time>
+                </li>
+                <li class="certification-entry">
+                  <span class="cert-index">04</span>
+                  <span class="cert-title">Grasshopper for Footwear</span>
+                  <time class="cert-date">December 2024</time>
+                </li>
+                <li class="certification-entry">
+                  <span class="cert-index">05</span>
+                  <span class="cert-title">3D Footwear Modelling in Rhino 7</span>
+                  <time class="cert-date">October 2024</time>
+                </li>
+                <li class="certification-entry">
+                  <span class="cert-index">06</span>
+                  <span class="cert-title">3D Footwear Modelling in Blender 3.4</span>
+                  <time class="cert-date">August 2024</time>
+                </li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 6: PROJECTS -->
+      <section class="section projects-section" id="projects">
+        <div class="container">
+          <header class="section-header">
+            <span class="section-index">06</span>
+            <h2 class="section-heading">Projects</h2>
+          </header>
+
+          <div class="projects-layout">
+            <!-- Category 1: Case Competitions -->
+            <div class="projects-category">
+              <h3 class="category-heading">Case Competitions</h3>
+              <div class="competitions-list">
+                <article class="competition-entry">
+                  <span class="entry-index">01</span>
+                  <h4 class="competition-title">Drishti 2026- Boardroom Brawlz by IIMB</h4>
+                  <a
+                    class="pdf-link"
+                    href="projects/Team%20Nexus.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >Open PDF ↗</a>
+                </article>
+
+                <article class="competition-entry">
+                  <span class="entry-index">02</span>
+                  <h4 class="competition-title">Business Tangent 2026 by St Stephens College</h4>
+                  <a
+                    class="pdf-link"
+                    href="projects/DASALA%20MOSA.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >Open PDF ↗</a>
+                </article>
+
+                <article class="competition-entry">
+                  <span class="entry-index">03</span>
+                  <h4 class="competition-title">The HR Money Heist by Great Lakes Institute of Management</h4>
+                  <a
+                    class="pdf-link"
+                    href="projects/THE%20HR%20MONEY%20HEIST.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >Open PDF ↗</a>
+                </article>
+
+                <article class="competition-entry">
+                  <span class="entry-index">04</span>
+                  <h4 class="competition-title">Armageddon 2026 by IIMA x The Red Brick Summit</h4>
+                  <a
+                    class="pdf-link"
+                    href="projects/TEAMRGB_Armageddon2026.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >Open PDF ↗</a>
+                </article>
+              </div>
+            </div>
+
+            <!-- Category 2: Research -->
+            <div class="projects-category research-category">
+              <h3 class="category-heading">Research</h3>
+              <article class="research-entry">
+                <div class="research-meta">
+                  <span class="research-type">Independent Literature Review</span>
+                  <time class="research-date">December 2025</time>
+                </div>
+                <h4 class="research-title">Consumer Psychology &amp; Product Design</h4>
+                <p class="research-desc">
+                  Explored how visual design cues influence consumers' perceptions of product quality and purchase intention.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 7: CONTACT ME (NO FOOTER FOLLOWS) -->
+      <section class="section contact-section" id="contact">
+        <div class="container">
+          <header class="section-header">
+            <span class="section-index">07</span>
+            <h2 class="section-heading">Let's get in touch.</h2>
+          </header>
+
+          <div class="contact-layout">
+            <div class="contact-lead-wrapper">
+              <p class="contact-lead">
+                Have a project in mind, an opportunity to discuss, or simply want to connect? I'd be happy to hear from you.
+              </p>
+            </div>
+
+            <div class="contact-grid">
+              <a class="contact-card" href="mailto:aarju.aarju26@iimb.ac.in">
+                <span class="contact-channel">Email</span>
+                <span class="contact-address">
+                  aarju.aarju26@iimb.ac.in
+                  <span class="arrow-icon" aria-hidden="true">↗</span>
+                </span>
+              </a>
+
+              <a class="contact-card" href="https://www.linkedin.com/in/aarju07" target="_blank" rel="noopener noreferrer">
+                <span class="contact-channel">LinkedIn</span>
+                <span class="contact-address">
+                  linkedin.com/in/aarju07
+                  <span class="arrow-icon" aria-hidden="true">↗</span>
+                </span>
+              </a>
+
+              <a class="contact-card" href="tel:+918595061020">
+                <span class="contact-channel">Phone</span>
+                <span class="contact-address">
+                  +91 8595061020
+                  <span class="arrow-icon" aria-hidden="true">↗</span>
+                </span>
+              </a>
+
+              <a class="contact-card" href="https://www.instagram.com/zoofable" target="_blank" rel="noopener noreferrer">
+                <span class="contact-channel">Instagram</span>
+                <span class="contact-address">
+                  @zoofable
+                  <span class="arrow-icon" aria-hidden="true">↗</span>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Vanilla JavaScript for Theme Switcher & Mobile Navigation -->
+    <script>
+      (function () {
+        // Theme switching logic
+        const themeToggle = document.getElementById('theme-toggle');
+        const storedTheme = localStorage.getItem('aarju-theme');
+
+        if (storedTheme === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        } else {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+
+        if (themeToggle) {
+          themeToggle.addEventListener('click', function () {
+            const currentTheme = document.documentElement.getAttribute('data-theme');
+            const targetTheme = currentTheme === 'dark' ? 'light' : 'dark';
+            document.documentElement.setAttribute('data-theme', targetTheme);
+            localStorage.setItem('aarju-theme', targetTheme);
+          });
+        }
+
+        // Mobile navigation drawer logic
+        const navToggle = document.querySelector('.mobile-nav-toggle');
+        const navMenu = document.getElementById('primary-navigation');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        if (navToggle && navMenu) {
+          navToggle.addEventListener('click', function () {
+            const isExpanded = navToggle.getAttribute('aria-expanded') === 'true';
+            navToggle.setAttribute('aria-expanded', !isExpanded);
+            navMenu.classList.toggle('is-open', !isExpanded);
+          });
+
+          navLinks.forEach(function (link) {
+            link.addEventListener('click', function () {
+              navToggle.setAttribute('aria-expanded', 'false');
+              navMenu.classList.remove('is-open');
+            });
+          });
+        }
+      })();
+    </script>
+  </body>
+</html>
